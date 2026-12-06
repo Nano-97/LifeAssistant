@@ -130,6 +130,441 @@ MENU_SETTIMANE.push({
   ]
 });
 
+
+// Settimana 7-13 dicembre (martedì 8 festa: pranzo a casa).
+MENU_SETTIMANE.push({
+  "settimana": "2026-12-07",
+  "giorni": {
+    "1": {
+      "colazione": "c1",
+      "pranzo": "Mensa",
+      "spuntino": "Pera e mandorle, prima dell'allenamento",
+      "cena": "salmone"
+    },
+    "2": {
+      "colazione": "c2",
+      "pranzo": "pasta-ceci",
+      "spuntino": "Yogurt greco con kiwi",
+      "cena": "uova-purgatorio"
+    },
+    "3": {
+      "colazione": "c3",
+      "pranzo": "Mensa",
+      "spuntino": "Pane integrale e cachi, prima del padel",
+      "cena": "pasta-ceci-bis"
+    },
+    "4": {
+      "colazione": "c4",
+      "pranzo": "Mensa",
+      "spuntino": "Mela e noci, prima dell'allenamento",
+      "cena": "tacchino"
+    },
+    "5": {
+      "colazione": "c5",
+      "pranzo": "Mensa",
+      "spuntino": "Yogurt greco con miele",
+      "cena": "libero"
+    },
+    "6": {
+      "colazione": "c6",
+      "pranzo": "pasta-cavolonero",
+      "spuntino": "Cachi e mandorle, dopo la seduta C",
+      "cena": "merluzzo-umido"
+    },
+    "0": {
+      "colazione": "c7",
+      "pranzo": "risotto-zucca",
+      "spuntino": "Pane integrale con hummus",
+      "cena": "piadina-bresaola"
+    }
+  },
+  "ricette": {
+    "c1": {
+      "nome": "Yogurt greco con avena, kiwi e noci",
+      "tempo": "3 min",
+      "ingredienti": [
+        "170 g di yogurt greco",
+        "30 g di fiocchi d'avena",
+        "1 kiwi",
+        "15 g di noci"
+      ],
+      "passi": [
+        "Taglia il kiwi a pezzetti.",
+        "Metti in una ciotola yogurt, avena, kiwi e noci spezzettate e mescola."
+      ]
+    },
+    "c2": {
+      "nome": "Pane integrale, 2 uova strapazzate, spremuta d'arancia",
+      "tempo": "10 min",
+      "ingredienti": [
+        "2 uova",
+        "60 g di pane integrale (2 fette)",
+        "2 arance",
+        "1 cucchiaino d'olio (4 g)",
+        "Sale"
+      ],
+      "passi": [
+        "Spremi le arance.",
+        "Sbatti le uova con un pizzico di sale.",
+        "Scalda l'olio in padella antiaderente a fuoco basso, versa le uova e mescola con una spatola per 2-3 minuti, finché sono rapprese ma ancora morbide.",
+        "Servi con il pane tostato."
+      ]
+    },
+    "c3": {
+      "nome": "Porridge d'avena col latte, mela e burro d'arachidi",
+      "tempo": "7 min",
+      "ingredienti": [
+        "50 g di fiocchi d'avena",
+        "250 ml di latte",
+        "1 mela",
+        "15 g di burro d'arachidi (1 cucchiaio)"
+      ],
+      "passi": [
+        "Taglia la mela a cubetti di 1 cm.",
+        "In un pentolino metti avena, latte e mela, porta a bollore e cuoci a fuoco basso 4-5 minuti, mescolando, finché è cremoso.",
+        "Versa in una ciotola e aggiungi il burro d'arachidi."
+      ]
+    },
+    "c4": {
+      "nome": "Yogurt greco con avena, cachi e mandorle",
+      "tempo": "3 min",
+      "ingredienti": [
+        "170 g di yogurt greco",
+        "30 g di fiocchi d'avena",
+        "1 cachi",
+        "15 g di mandorle"
+      ],
+      "passi": [
+        "Apri il cachi e prendi la polpa con un cucchiaio.",
+        "Mescola in una ciotola con yogurt, avena e mandorle."
+      ]
+    },
+    "c5": {
+      "nome": "Pane integrale con ricotta e miele, mandarini",
+      "tempo": "4 min",
+      "ingredienti": [
+        "60 g di pane integrale (2 fette)",
+        "80 g di ricotta",
+        "1 cucchiaino di miele (7 g)",
+        "2 mandarini"
+      ],
+      "passi": [
+        "Tosta il pane.",
+        "Spalma la ricotta e aggiungi un filo di miele. Mandarini a parte."
+      ]
+    },
+    "c6": {
+      "nome": "Porridge d'avena col latte, pera e noci",
+      "tempo": "7 min",
+      "ingredienti": [
+        "50 g di fiocchi d'avena",
+        "250 ml di latte",
+        "1 pera",
+        "15 g di noci"
+      ],
+      "passi": [
+        "Taglia la pera a cubetti di 1 cm.",
+        "In un pentolino cuoci avena, latte e pera 4-5 minuti a fuoco basso dal bollore, mescolando.",
+        "Completa con le noci spezzettate."
+      ]
+    },
+    "c7": {
+      "nome": "2 uova strapazzate, pane integrale, kiwi",
+      "tempo": "8 min",
+      "ingredienti": [
+        "2 uova",
+        "60 g di pane integrale (2 fette)",
+        "1 kiwi",
+        "1 cucchiaino d'olio (4 g)",
+        "Sale"
+      ],
+      "passi": [
+        "Sbatti le uova con un pizzico di sale.",
+        "Cuocile in padella con l'olio a fuoco basso per 2-3 minuti, mescolando.",
+        "Servi con il pane tostato e il kiwi."
+      ]
+    },
+    "salmone": {
+      "nome": "Salmone al forno con patate e broccoli",
+      "tempo": "40 min",
+      "ingredienti": [
+        "180 g di filetto di salmone",
+        "250 g di patate",
+        "250 g di broccoli",
+        "1/2 limone",
+        "1 cucchiaio e mezzo d'olio (15 g)",
+        "Rosmarino (se ce l'hai), sale e pepe"
+      ],
+      "passi": [
+        "Accendi il forno a 200 °C ventilato. Taglia le patate a cubi di 2 cm, condiscile con 1 cucchiaino d'olio, sale e rosmarino, stendile su una teglia con carta forno e inforna.",
+        "Dividi i broccoli in cimette di 3 cm; pela il gambo e taglialo a rondelle. Dopo 10 minuti aggiungili nella teglia accanto alle patate con 1 cucchiaino d'olio e un pizzico di sale. Gira tutto.",
+        "Dopo altri 8 minuti metti nella teglia il salmone, con la pelle verso il basso, con sale, pepe, un po' di scorza di limone grattugiata e 1 cucchiaino d'olio.",
+        "Cuoci ancora 12 minuti: il salmone è pronto quando si sfalda con la forchetta. Servi con il succo del mezzo limone."
+      ]
+    },
+    "pasta-ceci": {
+      "nome": "Pasta e ceci (2 porzioni: una per mercoledì)",
+      "tempo": "35 min",
+      "ingredienti": [
+        "160 g di pasta corta (ditalini o mista)",
+        "1 scatola di ceci da 400 g (240 g sgocciolati)",
+        "1/2 cipolla",
+        "1 carota",
+        "1 spicchio d'aglio",
+        "1 rametto di rosmarino",
+        "30 g di passata di pomodoro (2 cucchiai)",
+        "700 ml di brodo vegetale caldo",
+        "2 cucchiai d'olio (20 g)",
+        "20 g di grana grattugiato",
+        "Sale e pepe"
+      ],
+      "passi": [
+        "Trita fini cipolla e carota.",
+        "In una pentola scalda 1 cucchiaio d'olio con l'aglio schiacciato e il rosmarino, aggiungi il trito e fallo appassire a fuoco medio per 5 minuti.",
+        "Aggiungi i ceci sciacquati e la passata, mescola per 2 minuti.",
+        "Versa il brodo, porta a bollore e cuoci 10 minuti. Togli aglio e rosmarino e frulla metà dei ceci con il frullatore a immersione (o schiacciali con una forchetta): la base diventa cremosa.",
+        "Butta la pasta direttamente nella pentola e cuocila per il tempo della confezione più 1-2 minuti, mescolando spesso. Se si asciuga troppo aggiungi mezzo bicchiere d'acqua calda. Assaggia e sala.",
+        "Servi una porzione con l'olio rimasto a crudo, metà del grana e pepe. Metti l'altra in un contenitore in frigo per mercoledì sera (si tiene 3 giorni)."
+      ],
+      "nota": "Martedì 8 è festa (Immacolata): niente mensa, pranzo a casa."
+    },
+    "uova-purgatorio": {
+      "nome": "Uova in purgatorio, pane integrale, insalata di finocchi",
+      "tempo": "20 min",
+      "ingredienti": [
+        "2 uova",
+        "250 ml di passata di pomodoro",
+        "1 spicchio d'aglio",
+        "60 g di pane integrale",
+        "1 finocchio",
+        "1/2 limone",
+        "1 cucchiaio d'olio (10 g)",
+        "Origano e sale"
+      ],
+      "passi": [
+        "In una padella da 20 cm scalda 1 cucchiaino d'olio con l'aglio per 1 minuto. Aggiungi la passata, 50 ml d'acqua, un pizzico di sale e l'origano e cuoci 8 minuti a fuoco medio-basso.",
+        "Togli l'aglio, fai due incavi nel sugo con un cucchiaio e rompi un uovo in ciascuno.",
+        "Copri e cuoci 6-7 minuti a fuoco basso, finché l'albume è bianco e il tuorlo ancora morbido.",
+        "Intanto affetta sottile il finocchio e condiscilo con il resto dell'olio, sale e il succo di limone.",
+        "Servi con il pane tostato per la scarpetta."
+      ]
+    },
+    "pasta-ceci-bis": {
+      "nome": "Pasta e ceci (la porzione di martedì)",
+      "tempo": "5 min",
+      "ingredienti": [
+        "1 porzione di pasta e ceci preparata martedì",
+        "1 filo d'olio a crudo",
+        "10 g di grana",
+        "2 mandarini"
+      ],
+      "passi": [
+        "Scalda la pasta e ceci in un pentolino con 50 ml d'acqua, 4-5 minuti a fuoco medio, mescolando.",
+        "Completa con olio a crudo e grana. Mandarini come dessert."
+      ],
+      "nota": "Sera del padel: cena pronta in 5 minuti al rientro."
+    },
+    "tacchino": {
+      "nome": "Tacchino al limone, broccoli all'aglio e riso",
+      "tempo": "25 min",
+      "ingredienti": [
+        "180 g di fettine di petto di tacchino",
+        "70 g di riso basmati",
+        "300 g di broccoli",
+        "1 spicchio d'aglio",
+        "1/2 limone",
+        "1 cucchiaio e mezzo d'olio (15 g)",
+        "Sale e pepe"
+      ],
+      "passi": [
+        "Metti a bollire 1 litro d'acqua salata e cuoci il riso 10-12 minuti, poi scolalo.",
+        "Dividi i broccoli in cimette. In padella scalda 1 cucchiaino d'olio con l'aglio, aggiungi i broccoli, 100 ml d'acqua e un pizzico di sale, copri e cuoci 8-10 minuti a fuoco medio. Togli il coperchio negli ultimi 2 minuti per asciugare.",
+        "Scalda bene un'altra padella con 1 cucchiaino d'olio e cuoci il tacchino 2-3 minuti per lato.",
+        "Negli ultimi 30 secondi versa il succo del mezzo limone e 2 cucchiai d'acqua: si forma una salsina. Sala, pepa e servi con riso e broccoli, con il resto dell'olio a crudo."
+      ]
+    },
+    "libero": {
+      "nome": "Pasto libero (pizza, uscita)",
+      "tempo": "",
+      "ingredienti": [],
+      "passi": [
+        "Goditela, senza sensi di colpa."
+      ]
+    },
+    "pasta-cavolonero": {
+      "nome": "Pasta integrale con cavolo nero, salsiccia e grana",
+      "tempo": "25 min",
+      "ingredienti": [
+        "90 g di pasta integrale corta",
+        "1 salsiccia (circa 100 g)",
+        "150 g di cavolo nero (mezzo mazzo)",
+        "1 spicchio d'aglio",
+        "15 g di grana grattugiato",
+        "1 cucchiaino d'olio (4 g)",
+        "Peperoncino (se ti piace)"
+      ],
+      "passi": [
+        "Metti a bollire 2 litri d'acqua con il sale.",
+        "Al cavolo nero togli la costola centrale, taglia le foglie a strisce di 1 cm e lavale. Buttale nell'acqua che bolle e dopo 5 minuti aggiungi la pasta: cuoci per il tempo della confezione.",
+        "Intanto togli il budello alla salsiccia e sbriciolala in padella con l'olio e l'aglio. Cuoci 6-7 minuti a fuoco medio, finché è dorata. Togli l'aglio.",
+        "Scola pasta e cavolo nero tenendo mezzo mestolo d'acqua di cottura. Saltali 1 minuto in padella con la salsiccia e l'acqua tenuta da parte.",
+        "Togli dal fuoco, aggiungi il grana e il peperoncino e mescola."
+      ]
+    },
+    "merluzzo-umido": {
+      "nome": "Merluzzo in umido al pomodoro, pane integrale, radicchio",
+      "tempo": "25 min",
+      "ingredienti": [
+        "200 g di filetti di merluzzo",
+        "200 ml di passata di pomodoro",
+        "1 spicchio d'aglio",
+        "6 olive (se ce le hai)",
+        "60 g di pane integrale",
+        "1/2 cespo di radicchio",
+        "1 cucchiaio e mezzo d'olio (15 g)",
+        "Origano, sale, aceto"
+      ],
+      "passi": [
+        "In una padella con i bordi alti scalda 1 cucchiaio d'olio con l'aglio per 1 minuto. Aggiungi la passata, 50 ml d'acqua, un pizzico di sale, origano e olive e cuoci 5 minuti.",
+        "Taglia il merluzzo in 3-4 pezzi e adagialo nel sugo. Copri e cuoci 8-10 minuti a fuoco basso, senza girarlo, finché si sfalda.",
+        "Taglia il radicchio a striscioline e condiscilo con il resto dell'olio, sale e un goccio d'aceto.",
+        "Servi con il pane per il sugo."
+      ],
+      "nota": "Se il merluzzo è surgelato, mettilo in frigo a scongelare venerdì sera."
+    },
+    "risotto-zucca": {
+      "nome": "Risotto alla zucca e rosmarino",
+      "tempo": "30 min",
+      "ingredienti": [
+        "90 g di riso da risotto (Carnaroli o Arborio)",
+        "200 g di zucca già pulita",
+        "1/2 cipolla",
+        "600 ml di brodo vegetale",
+        "20 g di grana grattugiato",
+        "1 cucchiaio d'olio (10 g)",
+        "5 g di burro (se ce l'hai)",
+        "Rosmarino"
+      ],
+      "passi": [
+        "Scalda il brodo in un pentolino e tienilo caldo a fuoco basso.",
+        "Taglia la zucca a cubetti di 1 cm e trita fine la cipolla.",
+        "In una pentola scalda l'olio e fai appassire la cipolla a fuoco medio per 3 minuti. Aggiungi la zucca, il rosmarino e un mestolo di brodo e cuoci 8 minuti, finché la zucca è morbida; schiacciane metà con il cucchiaio.",
+        "Aggiungi il riso e mescola 1 minuto.",
+        "Versa il brodo un mestolo alla volta, aggiungendone altro solo quando il precedente è assorbito, e mescola spesso. Ci vogliono 16-18 minuti.",
+        "Togli dal fuoco, aggiungi grana e burro, mescola e lascia riposare 1 minuto con il coperchio."
+      ]
+    },
+    "piadina-bresaola": {
+      "nome": "Piadina con bresaola, rucola e grana",
+      "tempo": "5 min",
+      "ingredienti": [
+        "1 piadina",
+        "70 g di bresaola",
+        "20 g di rucola",
+        "20 g di grana a scaglie",
+        "1/2 limone"
+      ],
+      "passi": [
+        "Scalda la piadina in una padella asciutta 1 minuto per lato.",
+        "Farcisci metà piadina con bresaola, rucola e grana, aggiungi qualche goccia di limone, chiudi a mezzaluna e servi subito."
+      ]
+    }
+  },
+  "spesa": [
+    {
+      "reparto": "Frutta e verdura",
+      "voci": [
+        "Kiwi (5)",
+        "Cachi (4)",
+        "Pere (3)",
+        "Mele (3)",
+        "Arance (4)",
+        "Mandarini (1 kg)",
+        "Limoni (2)",
+        "Broccoli (2, circa 600 g)",
+        "Finocchi (1)",
+        "Cavolo nero (1 mazzo, se finito)",
+        "Radicchio (1 cespo)",
+        "Zucca (1 spicchio, circa 300 g)",
+        "Rucola (1 busta)",
+        "Patate (300 g)",
+        "Carote e cipolle (se finite)"
+      ]
+    },
+    {
+      "reparto": "Pane e forno",
+      "voci": [
+        "Pane integrale",
+        "Piadine (se finite)"
+      ]
+    },
+    {
+      "reparto": "Carne e salumi",
+      "voci": [
+        "Fettine di petto di tacchino (180 g)",
+        "Salsiccia (1, circa 100 g)",
+        "Bresaola (70 g)"
+      ]
+    },
+    {
+      "reparto": "Pesce",
+      "voci": [
+        "Filetto di salmone (180 g)",
+        "Merluzzo (200 g, anche surgelato)"
+      ]
+    },
+    {
+      "reparto": "Latticini e uova",
+      "voci": [
+        "Uova (6)",
+        "Yogurt greco bianco (1 kg)",
+        "Latte (1 l)",
+        "Ricotta (100 g)",
+        "Grana (se finito)"
+      ]
+    },
+    {
+      "reparto": "Pasta, riso e cereali",
+      "voci": [
+        "Pasta corta, ditalini o mista (500 g)",
+        "Riso basmati (se finito)",
+        "Riso da risotto (se finito)",
+        "Pasta integrale (se finita)",
+        "Avena (se finita)"
+      ]
+    },
+    {
+      "reparto": "Legumi e conserve",
+      "voci": [
+        "Ceci in scatola (1 da 400 g)",
+        "Passata di pomodoro (1)",
+        "Hummus",
+        "Olive (facoltative)"
+      ]
+    },
+    {
+      "reparto": "Colazione e frutta secca",
+      "voci": [
+        "Burro d'arachidi (se finito)",
+        "Mandorle e noci (se finite)",
+        "Miele (se finito)"
+      ]
+    },
+    {
+      "reparto": "Olio, condimenti e brodo",
+      "voci": [
+        "Brodo vegetale (se finito)",
+        "Aglio (se finito)",
+        "Rosmarino (se non ce l'hai)"
+      ]
+    },
+    {
+      "reparto": "Surgelati",
+      "voci": []
+    }
+  ]
+});
+
 // Sceglie la settimana: per il menu quella che contiene la data, per la spesa da sabato quella successiva.
 function settimanaPer(data, candidati) {
   const g = new Date(data); g.setHours(12, 0, 0, 0); g.setDate(g.getDate() - ((g.getDay() + 6) % 7));

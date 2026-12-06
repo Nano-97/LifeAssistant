@@ -1,15 +1,15 @@
 // Schede di allenamento (ciclo di 4 settimane, dal piano settimanale).
 // Si aggiornano qui quando cambia il piano.
 const PROGRAMMA = {
-  aggiornato: '2026-11-23',
-  nota: "Prime 2 settimane a intensità media: a fine serie tieni 2-3 ripetizioni in serbo.",
+  aggiornato: '2026-12-06',
+  nota: "Dal 7/12: B si sposta al giovedì (il mercoledì c'è il padel) e C al sabato. Restiamo a intensità media: a fine serie tieni 2-3 ripetizioni in serbo.",
   settimana: {
     1: 'A', // lunedì
     2: 'CORSA',
-    3: 'B',
-    4: 'RIPOSO',
-    5: 'C',
-    6: 'LIBERO',
+    3: 'LIBERO',
+    4: 'B',
+    5: 'RIPOSO',
+    6: 'C',
     0: 'RIPOSO_DOM'
   },
   // Spostamenti su date precise (yyyy-mm-dd), hanno la precedenza sulla settimana tipo.
@@ -56,7 +56,7 @@ const PROGRAMMA = {
     },
     C: {
       nome: 'Seduta C: circuito dinamico', dove: 'Fuori', durata: '45 min', riscaldamento: true,
-      intro: '10 min di corsa leggera, poi 4 giri del circuito (1 min di pausa tra i giri), poi 10-15 min di corsa facile.',
+      intro: '10 min di corsa leggera, poi 4 giri del circuito (1 min di pausa tra i giri), poi 15 min di corsa facile con battito sotto 150. È la seconda corsa della settimana.',
       giri: 4,
       esercizi: [
         { nome: 'Squat jump', rip: '10' },
@@ -69,13 +69,13 @@ const PROGRAMMA = {
     },
     CORSA: {
       nome: 'Corsa facile', dove: 'Fuori', durata: '20-30 min',
-      intro: "Ritmo facile, 7:15-7:45/km: devi riuscire a parlare. Prime 2 settimane: 4 min di corsa e 1 di camminata. Poi corsa continua fino a 40 min.",
+      intro: "Guida il cuore, non il ritmo: battito sotto 150 (zona 2), devi riuscire a parlare. Se sale, cammina finché scende. Ancora 4 min di corsa e 1 di camminata, poi corsa continua fino a 40 min.",
       esercizi: [
-        { nome: 'Corsa 4 min + camminata 1 min', serie: 4, rip: 'ripetizioni' }
+        { nome: 'Corsa 4 min + camminata 1 min', serie: 5, rip: 'ripetizioni', nota: 'Battito sotto 150' }
       ]
     },
     RIPOSO: { nome: 'Riposo attivo', dove: 'Ovunque', durata: '15-20 min', intro: 'Camminata o mobilità.', esercizi: [] },
-    LIBERO: { nome: 'Sport libero (bonus)', dove: 'Fuori', durata: 'a piacere', intro: 'Padel, tennis o calcetto. Da febbraio diventa la corsa lunga.', esercizi: [] },
+    LIBERO: { nome: 'Padel o sport libero (bonus)', dove: 'Fuori', durata: 'a piacere', intro: 'Padel, tennis o calcetto. Fai il riscaldamento spalla prima di giocare.', esercizi: [] },
     RIPOSO_DOM: { nome: 'Riposo', dove: '', durata: '', intro: 'Giorno libero. La domenica sera arriva il piano nuovo.', esercizi: [] }
   },
   progressione: [
