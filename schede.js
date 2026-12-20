@@ -15,7 +15,10 @@ const PROGRAMMA = {
   // Spostamenti su date precise (yyyy-mm-dd), hanno la precedenza sulla settimana tipo.
   eccezioni: {
     '2026-11-25': 'RIPOSO', // seduta B spostata a giovedì
-    '2026-11-26': 'B'
+    '2026-11-26': 'B',
+    '2026-12-24': 'RIPOSO', // feste: settimana leggera
+    '2026-12-25': 'RIPOSO_DOM',
+    '2026-12-26': 'CORSA'
   },
   schede: {
     RISCALDAMENTO: {
