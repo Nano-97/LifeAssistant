@@ -18,7 +18,9 @@ const PROGRAMMA = {
     '2026-11-26': 'B',
     '2026-12-24': 'RIPOSO', // feste: settimana leggera
     '2026-12-25': 'RIPOSO_DOM',
-    '2026-12-26': 'CORSA'
+    '2026-12-26': 'CORSA',
+    '2026-12-31': 'RIPOSO',
+    '2027-01-01': 'RIPOSO_DOM'
   },
   schede: {
     RISCALDAMENTO: {
